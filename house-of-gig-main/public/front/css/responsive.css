@@ -1,0 +1,1164 @@
+@media only screen and (max-width: 1920px) and (min-width: 1500px) {
+  .container {
+    max-width: 1290px;
+  }
+}
+
+@media only screen and (max-width: 1600px) {
+  html {
+    overflow-x: hidden;
+  }
+  .main-slider {
+    margin: 0 70px;
+    padding: 3rem 0;
+    height: 600px;
+  }
+
+  .main-slider h1 {
+    font-size: 4rem;
+  }
+
+  .slide-inner.bg-image {
+    border-radius: 50px;
+  }
+
+  .form-inline {
+    margin-left: 1.125rem;
+  }
+
+  .navbar-nav {
+    gap: 1.95rem;
+  }
+
+  .brand-wrapp .hover-img {
+    width: 100%;
+    max-width: unset;
+    height: 100%;
+}
+
+.brand-imag img {
+    width: 100%;
+    max-width: unset;
+    height: 100%;
+}
+
+.brand-imag {
+    width: 100%;
+    height: 100%;
+}
+
+.brand-wrapp {
+    padding: 1rem;
+}
+
+  .navbar-nav .nav-item .nav-link {
+    font-size: 0.925rem;
+  }
+
+  a.themeBtn {
+    padding: 13px 18px;
+  }
+
+  .slideOne {
+    margin-top: 0rem;
+  }
+
+  .slideOne h3 {
+    font-size: 55px;
+  }
+
+  a.navbar-brand img {
+    width: 125px;
+  }
+
+  .brand-sec .mainHead {
+    font-size: 35px;
+  }
+
+  .brand-content h5 {
+    font-size: 1.2rem;
+  }
+
+  section.brand-sec {
+    padding: 4rem 0;
+  }
+
+  .about-imag::before {
+    height: 489px;
+    width: 445px;
+  }
+
+  section.about-sec {
+    padding: 2rem 0;
+  }
+
+  .about-content .mainHead {
+    font-size: 2.4rem;
+  }
+
+  .about-content .subHead {
+    font-size: 1.5rem;
+  }
+
+  .about-content p {
+    font-size: 1rem;
+  }
+
+  .solotuion-sec .mainHead {
+    font-size: 4rem;
+  }
+
+  .solotuion-content h4 {
+    font-size: 30px;
+    bottom: 40px;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+  }
+
+  .meet-sec .mainHead {
+    margin-bottom: 28px;
+    font-size: 3.8rem;
+  }
+
+
+
+  .meet-content h4 {
+    font-size: 24px;
+  }
+
+  section.meet-sec {
+    padding: 4rem 0;
+  }
+
+  .solotuion-sec {
+    padding: 2rem 125px;
+  }
+
+  .products-sec {
+    padding: 4.5rem 0px;
+  }
+
+  section.products-sec .mainHead {
+    margin-bottom: 45px;
+  }
+
+  .products-content a {
+    font-size: 25px;
+  }
+
+  .contact-top .mainHead {
+    font-size: 2rem;
+  }
+
+  .feedbak-sec {
+    padding: 3rem 0;
+  }
+
+  form.contact-form .form-control {
+    width: 100%;
+  }
+
+  .services-content {
+    height: 258px;
+  }
+
+  .solotuion-sec {
+    padding: 2rem 70px;
+  }
+
+  .feedbak-sec {
+    margin: 0 70px 70px 70px;
+  }
+
+  .feedbak-content p {
+    font-size: 1rem;
+  }
+
+  .party-sec {
+    margin: 0 70px;
+  }
+
+  .contact-sec {
+    margin: 2rem 70px;
+  }
+
+  form.contact-form .col-md-4,
+  form.contact-form .col-md-3 {
+    padding: 0 7px;
+  }
+
+  form.contact-form .form-control::placeholder {
+    font-size: 0.8rem;
+  }
+
+  form.contact-form button {
+    padding: 18px 34px;
+  }
+
+  .contact-top p {
+    font-size: 0.775rem;
+    margin-top: 0.8rem;
+  }
+
+  footer {
+    margin: 0px 70px 50px;
+    padding: 54px 32px 20px;
+  }
+
+  .footer-bottom {
+    margin-top: 2rem;
+  }
+
+  .brand-sec .party-next {
+    right: 7%;
+  }
+
+  .brand-sec .party-prev {
+    left: 7%;
+  }
+
+  .best_bg .mainHead {
+    font-size: 50px;
+  }
+
+  section.best-sec {
+    padding: 0 66px;
+  }
+
+  .innerBan h2 {
+    font-size: 4rem;
+    margin-bottom: 0;
+  }
+
+  section.contact-inner.sign-inner {
+    padding: 4rem 0;
+  }
+  .listingcontent .themeBtn {
+    padding: 0.75rem 4.25rem;
+    white-space: nowrap;
+  }
+
+  .filter-main {
+    padding: 2.75rem 2.75rem 3.75rem 2.75rem;
+  }
+
+  .listing-overlay {
+    padding: 2.25rem 1.125rem 2.5rem 1.5625rem;
+  }
+}
+
+@media only screen and (max-width: 1445px) {
+  .main-slider {
+    height: 486px;
+  }
+
+  .dj {
+    margin: 0 4rem;
+}
+form.loginform {
+    padding: 3rem 2rem;
+}
+  .services-wrapp {
+    padding: 1rem;
+}
+
+  .party-content .mainHead {
+    font-size: 3.375rem;
+    margin-bottom: 1rem;
+    color: #000;
+    line-height: 1.5;
+  }
+
+  .themeBtn {
+    padding: 15px;
+  }
+
+  form.contact-form button {
+    padding: 15px 20px;
+  }
+
+  footer {
+    padding: 80px 30px 28px 30px;
+  }
+
+  .footer-top {
+    margin-bottom: 30px;
+  }
+
+  .footer-bottom {
+    padding-top: 20px;
+    margin-top: 30px;
+  }
+
+  form.main-form .form-control {
+    height: 60px;
+  }
+
+  form.main-form .form-group span a i {
+    height: 60px;
+    width: 78px;
+  }
+
+  form.footer-form .form-group button {
+    padding: 16px 20px;
+  }
+
+  form.footer-form .form-control {
+    height: 55px;
+  }
+
+  .brand-sec .party-next {
+    right: 5%;
+  }
+
+  .brand-sec .party-prev {
+    left: 5%;
+  }
+
+  .solotuion-position h4 {
+    font-size: 29px;
+  }
+
+  .solotuion-position p {
+    font-size: 0.925rem;
+  }
+
+  .solotuion-position .themeBtn {
+    padding: 0.8rem 1.25rem;
+    font-size: 16px;
+  }
+
+  .best_bg .themeBtn {
+    padding: 20px 25px;
+    font-size: 16px;
+  }
+
+  .best_bg .mainHead {
+    font-size: 46px;
+  }
+
+  section.best-sec {
+    padding: 0 60px;
+  }
+
+  .brand-sec .party-prev {
+    left: 7px;
+    top: 58%;
+  }
+
+  .brand-sec .party-next {
+    right: 7px;
+    top: 58%;
+  }
+
+  /* .brand-sec .party-prev,
+  .brand-sec .party-next {
+    width: 30px;
+    height: 30px;
+  } */
+
+  .best_bg .mainHead {
+    font-size: 40px;
+    margin-left: 2rem;
+  }
+
+  .best_bg .themeBtn {
+    margin-left: 1.5rem;
+  }
+
+  .footer-top .mainHead {
+    font-size: 2.5rem;
+  }
+
+  footer .footerlogo img {
+    width: 8rem;
+  }
+
+  .brand-sec .party-next {
+    right: 4%;
+  }
+
+  .brand-sec .party-prev {
+    left: 4%;
+  }
+
+  .dj {
+    padding: 12rem 0;
+  }
+
+  .connecting {
+    padding: 12rem 0;
+  }
+
+  .toplogin {
+    margin-bottom: 1.75rem;
+  }
+
+  section.contact-inner.login-contact {
+    padding: 4rem 0;
+  }
+  .toplogin .mainHead {
+    font-size: 4rem;
+  }
+
+  .toplogin p {
+    font-size: 1.125rem;
+    line-height: 1;
+  }
+
+  section.vendorlist-sec {
+    padding: 4rem 1.5rem 3.5rem;
+  }
+  .profile-sec {
+    padding: 2rem 4rem;
+}
+}
+
+@media only screen and (max-width: 1366px) {
+  form.footer-form {
+    margin-right: 1rem;
+  }
+
+  html {
+    font-size: 15px;
+  }
+
+  .brand-sec .party-prev {
+    left: 0.6%;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .brand-sec .party-next {
+    right: 0.6%;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .best_bg {
+    padding: 50px 0;
+  }
+
+  footer {
+    padding: 50px 20px 20px 20px;
+  }
+
+  .dj {
+    padding: 8rem 0;
+  }
+
+  .dj_text h2 {
+    font-size: 3rem;
+  }
+
+  .connecting {
+    padding: 8rem 0;
+  }
+
+  .connecting_text h2 {
+    font-size: 3rem;
+  }
+
+  .connecting_text p {
+    padding: 0 4rem;
+  }
+
+  .toplogin .mainHead {
+    font-size: 4rem;
+  }
+
+  .toplogin p {
+    font-size: 1rem;
+  }
+
+  form.contactform.loginform {
+    padding: 4rem;
+  }
+
+  .innerBan {
+    margin: 0 4rem;
+  }
+
+  .listing-overlay {
+    padding: 2.25rem 1.125rem 2.5rem 1rem;
+  }
+
+  section.vendorlist-sec {
+    padding: 3rem 1.05rem 1.5rem;
+  }
+  section.contact-inner.vendor-contact {
+    padding: 5rem 0;
+  }
+
+  section.contact-inner.vendor-contact
+    form.contactform.loginform
+    textarea.form-control {
+    height: 7.5rem;
+    padding: 1rem;
+  }
+
+  section.contact-inner.vendor-contact input.form-control.file-option {
+    height: 13rem;
+  }
+
+  figure.meet-img img {
+    height: 230px;
+}
+
+.meet-wrapp {
+    padding: 2rem;
+}
+
+.feedbakimg1 {
+    left: 9rem;
+}
+
+.feedbakimg2 {
+    right: 9rem;
+}
+.dj {
+    margin: 0 2rem;
+}
+.studio-sec.inner {
+    padding: 2rem 5rem;
+}
+}
+
+@media (max-width: 1199.98px) {
+  html {
+    font-size: 14px;
+  }
+
+  form.main-form .form-group {
+    flex-wrap: wrap;
+  }
+  .services-wrapp {
+    padding: 1rem 1rem 5rem;
+}
+section.best-sec {
+        padding: 0 20px;
+    }
+
+  .homeSlider .swiper-pagination {
+    bottom: 20px;
+  }
+
+  .navbar-nav {
+    gap: 1.75rem;
+  }
+
+  .main-slider {
+    margin: 0 30px;
+  }
+
+  .services-content p {
+    margin: 0.75rem 0 0rem 0;
+  }
+
+  .services-content {
+    height: auto;
+  }
+
+  .about-imag::before {
+    height: 407px;
+    width: 371px;
+  }
+
+  .about-content {
+    padding-left: 38px;
+  }
+
+  .solotuion-sec {
+    padding: 2rem 30px;
+  }
+
+  .contact-sec {
+    margin: 2rem 30px;
+  }
+
+  .party-sec {
+    margin: 0 30px;
+  }
+
+  .feedbak-sec {
+    margin: 0 30px 30px;
+  }
+
+  section.meet-sec {
+    padding: 3rem 0;
+  }
+
+  .products-sec {
+    padding: 3rem 0px;
+  }
+
+  .solotuion-sec .mainHead {
+    font-size: 4rem;
+    margin: 0 0 1.5rem 0;
+  }
+
+  .solotuion-wrapp {
+    margin-bottom: 22px;
+  }
+
+  .services-sec {
+    padding: 2rem 0;
+  }
+
+  section.brand-sec {
+    padding: 3rem 0;
+  }
+
+  .meet-sec .mainHead {
+    margin-bottom: 46px;
+  }
+
+  .meet-content h4 {
+    font-size: 30px;
+  }
+
+  .feedbakimg1 {
+    left: 2.625rem;
+  }
+
+  .feedbakimg2 {
+    right: 2.625rem;
+  }
+
+  ul.footer-items li a {
+    font-size: 1.025rem;
+  }
+
+  form.contact-form button {
+    padding: 22px 38px;
+  }
+
+  footer {
+    margin: 0px 30px 30px;
+    padding: 65px 0 20px 0;
+  }
+
+  footer h3 {
+    font-size: 1.025rem;
+    margin-bottom: 1.05rem;
+    font-weight: 800;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+
+  .footer-top .mainHead {
+    font-size: 38px;
+  }
+
+  .listing-main h2 {
+    font-size: 2rem;
+    margin: 0 0 1rem 0;
+  }
+
+  ul.footer-items li a {
+        word-break: break-word;
+    }
+    .studio-sec.inner {
+    padding: 2rem;
+}
+.profile-sec {
+    padding: 2rem;
+}
+}
+
+@media (max-width: 991.98px) {
+  html {
+    font-size: 13px;
+  }
+
+  .form-inline {
+    justify-content: center;
+    margin-top: 1rem;
+  }
+  .services-wrapp {
+    padding: 1rem;
+}
+
+  form.main-form .form-group span {
+    width: 100%;
+}
+
+  .main-slider {
+    height: 435px;
+  }
+
+  .fa-bars:before {
+    content: "\f0c9";
+    color: #fff;
+  }
+
+  .slideOne h3 {
+    font-size: 50px;
+  }
+
+  .main-slider h1 {
+    font-size: 4rem;
+  }
+
+  .slideOne {
+    margin-top: 0rem;
+  }
+
+  form.main-form .form-control {
+    height: 50px;
+    width: 100%;
+  }
+
+  form.main-form .form-group span a i {
+    height: 50px;
+    width: 60px;
+  }
+
+  .slideOne h3 {
+    font-size: 40px;
+  }
+
+  .main-slider h1 {
+    font-size: 3.4rem;
+  }
+
+  .main-slider p {
+    font-size: 1rem;
+    margin: 0.75rem 0;
+  }
+
+  .about-imag::before {
+    height: 363px;
+    width: 331px;
+  }
+  .innerBan h2 {
+    font-size: 3.25rem;
+  }
+
+  section.contact-inner.login-contact {
+    padding: 3rem 0;
+  }
+
+  .toplogin .mainHead {
+    font-size: 3.5rem;
+  }
+
+  form.contactform.loginform {
+    padding: 3rem 2rem 2rem 2rem;
+  }
+
+  .loginform .form-check-label {
+    font-size: 1rem;
+  }
+
+  form.contactform.loginform a {
+    font-size: 1rem;
+  }
+
+  form.contactform.loginform button {
+    padding: 1rem 0;
+  }
+  .navbar-toggler {
+    border: 1px solid var(--white);
+  }
+
+  .listing-content .themeBtn {
+    padding: 0.875rem 1.075rem;
+  }
+
+  .listing-flex {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .listingcontent .themeBtn {
+    padding: 0.75rem 2.25rem;
+  }
+
+  .filter-main {
+    padding: 2.75rem 1.75rem 3.75rem 1.75rem;
+  }
+
+  .services-wrapp {
+    /* padding: 0px 20px 139px 20px; */
+    height: 100%;
+}
+.about-imag::before {
+    height: 295px;
+    width: 270px;
+}
+.solotuion-position .themeBtn {
+    font-size: 12px;
+}
+
+.solotuion-content h4 {
+    font-size: 18px;
+    bottom: 13%;
+}
+
+.products-content a {
+    font-size: 1.7rem;
+}
+
+form.contact-form button {
+    padding: 1.4rem;
+}
+footer {
+    padding: 3rem 0 10px;
+}
+
+.meet-wrapp {
+    padding: 1rem;
+}
+
+figure.solotuion-img img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.membership-sec .bg_box {
+    height: 100%;
+}
+.inner-content .mainHead {
+    margin-bottom: 2rem;
+}
+
+.contact-innertext p {
+    margin: 2rem 0 !important;
+}
+
+ul.innericon {
+    margin: 1rem 0;
+}
+
+form.contactform {
+    padding: 2rem;
+}
+.profile-sec {
+    padding: 2rem;
+}
+
+figure.profile-img img {
+    width: 150px;
+}
+
+.studioright-main {
+    padding: 1rem;
+}
+
+.studioright-main .themeBtn {
+    margin: 10px 0 0;
+    font-size: 14px;
+}
+}
+
+@media (max-width: 767.98px) {
+  html {
+    font-size: 12px;
+  }
+  .innerBan {
+    margin: 0 1rem;
+  }
+
+  .services-wrapp {
+    padding: 1rem;
+}
+
+.brand-wrapp {
+    padding: 0 0 1rem;
+}
+
+  .toplogin .mainHead {
+    font-size: 3rem;
+  }
+
+  .listing-main {
+    margin: 1.5rem 0 0;
+  }
+
+  .listing-overlay {
+    margin: 0 0 2rem 0;
+  }
+
+  section.vendorlist-sec {
+    padding: 3rem 2.05rem 1.5rem;
+  }
+
+  form.main-form .form-group span {
+    width: 100%;
+}
+.services-wrapp {
+    padding: 1rem;
+}
+.about-imag::before {
+    height: 560px;
+    width: 510px;
+}
+
+.about-content {
+    padding: 1rem 0 0;
+}
+
+figure.solotuion-img img {
+    width: 100%;
+}
+
+.meet-wrapp {
+    margin-bottom: 2rem;
+}
+
+.products-wrapp {
+    margin-bottom: 2rem;
+}
+
+.feedbakimg1 {
+    left: 0.7rem;
+    width: 30px;
+}
+
+.feedbakimg2 {
+    right: 0.7rem;
+    width: 30px;
+}
+
+
+.best_bg .mainHead {
+    font-size: 30px;
+}
+
+section.best-sec {
+    padding: 1rem 0;
+}
+figure.solotuion-img img {
+    height: 300px;
+}
+
+.brand-wrapp {
+    padding: 0 0 1rem;
+}
+
+.services-wrapp {
+    height: 400px;
+}
+
+.services-imag {
+    margin: 1rem;
+}
+.brand-wrapp {
+    padding: 0 0 1rem;
+}
+
+.services-wrapp {
+    height: auto;
+}
+
+.services-imag {
+    margin: 1rem;
+}
+section.how-it-section .mainHead {
+    font-size: 4rem;
+}
+
+.how-wrap {
+    margin: 2rem 0;
+}
+
+.how-wrap.howrap2 {
+    margin: 2rem 0;
+}
+
+
+.profile-sec {
+    padding: 1rem;
+}
+
+figure.profile-img img {
+    width: 100px;
+}
+
+.profile-content p {
+    width: 83%;
+}
+
+.profile-overlay {
+    gap: 1rem;
+}
+
+figure.profiel-sub {
+    padding: 0.625rem 1rem;
+}
+
+figure.profiel-sub h5 {
+    font-size: 15px;
+    padding: 0px;
+}
+
+.studio-sec.inner .col-md-8 {
+    margin-bottom: 2rem;
+}
+
+}
+
+@media (max-width: 575.98px) {
+  .toplogin .mainHead {
+    font-size: 2.5rem;
+  }
+.main-slider {
+    margin: 0 10px;
+}
+
+section.how-it-section .mainHead {
+    font-size: 2.7rem;
+    margin: 0 0 1rem;
+}
+section.how-it-section figure img {
+    height: auto;
+}
+
+.slideOne h3 {
+    font-size: 30px;
+}
+
+.main-slider h1 {
+    font-size: 2.7rem;
+    margin-top: 1rem;
+}
+.brand-wrapp {
+    padding: 1rem;
+    height: auto;
+}
+
+footer h3 {
+    margin: 1rem 0;
+}
+
+form.footer-form .form-control {
+    height: 40px;
+}
+
+form.footer-form .form-control {
+    padding: 10px;
+}
+
+ul.footer-list li a {
+    font-size: 1rem;
+}
+
+.brand-imag img {
+    width: 100%;
+    padding: 0;
+}
+
+.brand-imag {
+    height: auto;
+    width: 100%;
+}
+  .toplogin p {
+    font-size: 0.9375rem;
+  }
+
+  .innerBan h2 {
+    font-size: 2rem;
+  }
+
+  section.contact-inner.sign-inner {
+    padding: 3rem 0;
+  }
+
+  .listing-wrapp figure img {
+    height: 170px;
+    object-fit: cover;
+    object-position: right;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .listing-main h2 {
+    font-size: 1.75rem;
+  }
+
+  .about-imag::before {
+    width: 290px;
+    height: 320px;
+}
+.solotuion-sec .mainHead {
+    font-size: 2.5rem;
+}
+.solotuion-sec {
+    padding: 1rem 0;
+}
+section.products-sec .mainHead
+ {
+    font-size: 2.7rem;
+}
+.feedbak-sec {
+    margin: 0 1rem 1rem;
+    padding: 0.3rem;
+}
+.dj {
+    padding: 3rem 1rem;
+    margin: 1rem;
+}
+
+footer {
+    margin: 0;
+}
+
+.inner-content .mainHead {
+    font-size: 3rem;
+}
+
+.contact-sec {
+    margin: 0 1rem 2rem;
+}
+
+.about-content p {
+    width: fit-content !important;
+}
+.about-sec {
+    padding: 0 !important;
+}
+.brand-sec .mainHead {
+    font-size: 2.1rem;
+    line-height: 1.7;
+}
+
+.innerBan.about-banner{
+  margin-bottom: 1rem;
+}
+
+.studio-sec.inner {
+    padding: 1rem;
+}
+
+.profile-flex {
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.profile-overlay {
+    flex-direction: column;
+    text-align: center;
+}
+
+figure.profiel-sub {
+    margin: auto;
+}
+
+.profile-info span {
+    font-size: 14px;
+}
+
+.profile-content p {
+    text-align: center;
+    width: 100%;
+}
+
+.profile-info {
+    justify-content: center;
+}
+}
+
+@media (max-width: 320.98px) {
+}

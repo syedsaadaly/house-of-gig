@@ -1,0 +1,35 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up()
+    {
+        Schema::create('orders', function (Blueprint $table) {
+            $table->id();
+
+            $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('vendor_id');
+            $table->foreignId('package_id')->constrained()->cascadeOnDelete();
+
+            $table->decimal('amount', 10, 2);
+            $table->string('currency')->default('usd');
+
+            $table->string('payment_intent_id')->nullable();
+            $table->enum('status', ['pending', 'paid', 'failed', 'cancelled'])->default('pending');
+
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('orders');
+    }
+};
